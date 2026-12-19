@@ -18,7 +18,6 @@ ads30.adcolony.com
 ads-api.tiktok.com
 ads-api.twitter.com
 adserver.unityads.unity3d.com
-adservetx.media.net
 adservice.google.com
 adsfs.oppomobile.com
 ads-sg.tiktok.com
@@ -65,7 +64,6 @@ data.ads.oppomobile.com
 data.mistat.india.xiaomi.com
 data.mistat.rus.xiaomi.com
 data.mistat.xiaomi.com
-events.hotjar.io
 events.reddit.com
 events.redditmedia.com
 events3alt.adcolony.com
